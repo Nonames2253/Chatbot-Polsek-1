@@ -1,0 +1,53 @@
+{
+  "opsi": "OPSI1",
+  "total_pertanyaan_bank": 200,
+  "data_latih": 150,
+  "data_uji_klasifikasi": 50,
+  "pertanyaan_uji_eksternal": 50,
+  "jumlah_subtopik": 25,
+  "kelas": {
+    "sim": 40,
+    "skck": 40,
+    "kehilangan": 40,
+    "pengaduan": 40,
+    "jam_operasional": 40
+  },
+  "jumlah_per_subtopik": {
+    "syarat_sim_baru": 8,
+    "sim_baru_online": 8,
+    "sim_perpanjangan": 8,
+    "sim_masa_berlaku": 8,
+    "sim_ujian": 8,
+    "skck_syarat": 8,
+    "skck_online_superapp": 8,
+    "skck_jkn": 8,
+    "skck_biaya_masa": 8,
+    "skck_manual": 8,
+    "hilang_dokumen": 8,
+    "hilang_ktp": 8,
+    "hilang_sim": 8,
+    "hilang_stnk_bpkb": 8,
+    "hilang_dicuri": 8,
+    "dumas_pengertian": 8,
+    "dumas_vs_spkt": 8,
+    "dumas_online": 8,
+    "dumas_bukti": 8,
+    "dumas_personel": 8,
+    "jam_sim": 8,
+    "jam_skck": 8,
+    "jam_pengaduan": 8,
+    "jam_kantor": 8,
+    "jam_satpas": 8
+  },
+  "metode": "Multinomial Naive Bayes untuk klasifikasi intent; TF-IDF word/char n-gram untuk pencarian jawaban per subtopik.",
+  "rujukan_utama": [
+    "https://peraturan.bpk.go.id/Download/413486/Perkapolri%20Nomor%201%20Tahun%202026.pdf",
+    "https://skck-online.polri.go.id/",
+    "https://digitalkorlantas.polri.go.id/sim/",
+    "https://digitalkorlantas.polri.go.id/faq/",
+    "https://peraturan.bpk.go.id/Details/317386/perpol-no-2-tahun-2024",
+    "https://dumas.polri.go.id/",
+    "https://www.polri.go.id/layanan/spkt"
+  ],
+  "catatan": "Jawaban adalah panduan informasi. Validasi rincian layanan lokal, hari kerja, lokasi penerbit, biaya pada kanal resmi dan pejabat Polsek sebelum publikasi."
+}

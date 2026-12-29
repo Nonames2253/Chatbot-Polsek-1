@@ -1,0 +1,18 @@
+{
+  "nama_opsi": "OPSI1",
+  "total_pertanyaan": 200,
+  "data_latih": 150,
+  "data_uji": 50,
+  "uji_eksternal": 50,
+  "jumlah_subtopik": 25,
+  "jumlah_topik_per_intent": {
+    "sim": 5,
+    "skck": 5,
+    "kehilangan": 5,
+    "pengaduan": 5,
+    "jam_operasional": 5
+  },
+  "metode_klasifikasi": "TF-IDF N-Gram + Multinomial Naive Bayes",
+  "retrieval": "Pencarian kemiripan TF-IDF word n-gram + character n-gram pada subtopik di dalam intent hasil klasifikasi",
+  "split_note": "Data_Uji dipisah dari Data_Latih. Data_Uji_Eksternal tidak termasuk Data_Latih maupun Data_Gabungan; gunakan untuk memeriksa generalisasi jawaban."
+}

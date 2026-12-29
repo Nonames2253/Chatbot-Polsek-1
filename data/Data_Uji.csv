@@ -1,0 +1,51 @@
+﻿ID,Pertanyaan,Intent,Subtopik
+SYARAT_SIM_BARU-07,"Kalau baru pertama mengurus SIM, apa yang perlu saya bawa ke SATPAS?",sim,syarat_sim_baru
+SYARAT_SIM_BARU-08,Tolong jelaskan persiapan sebelum mengajukan SIM baru.,sim,syarat_sim_baru
+SIM_BARU_ONLINE-07,"Setelah daftar SIM online, kapan harus datang untuk ujian praktik?",sim,sim_baru_online
+SIM_BARU_ONLINE-08,Bisakah seluruh proses pembuatan SIM selesai tanpa ke SATPAS?,sim,sim_baru_online
+SIM_PERPANJANGAN-07,Bisakah perpanjang SIM tanpa antre panjang di SATPAS?,sim,sim_perpanjangan
+SIM_PERPANJANGAN-08,Bagaimana proses perpanjangan SIM A atau SIM C?,sim,sim_perpanjangan
+SIM_MASA_BERLAKU-07,Apakah SIM yang sudah mati harus mengikuti ujian dari awal?,sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-08,Bagaimana membedakan SIM masih aktif dan sudah kedaluwarsa?,sim,sim_masa_berlaku
+SIM_UJIAN-07,Apakah jadwal ujian SIM ditentukan setelah pendaftaran?,sim,sim_ujian
+SIM_UJIAN-08,Bagaimana persiapan agar siap mengikuti ujian SIM?,sim,sim_ujian
+SKCK_SYARAT-07,Dokumen apa saja yang perlu difoto atau diunggah saat mengajukan SKCK?,skck,skck_syarat
+SKCK_SYARAT-08,Tolong jelaskan daftar persyaratan SKCK sebelum saya mendaftar.,skck,skck_syarat
+SKCK_ONLINE_SUPERAPP-07,Bisakah saya mengajukan SKCK tanpa datang dulu ke kantor polisi?,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-08,Bagaimana cara memilih lokasi pengambilan SKCK di aplikasi?,skck,skck_online_superapp
+SKCK_JKN-07,"Kalau status BPJS sedang nonaktif, apa yang harus dilakukan sebelum mendaftar SKCK?",skck,skck_jkn
+SKCK_JKN-08,Kenapa aplikasi SKCK meminta informasi jaminan kesehatan?,skck,skck_jkn
+SKCK_BIAYA_MASA-07,Berapa tarif SKCK dan bagaimana cara membayarnya?,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-08,Apakah biaya SKCK sama untuk semua tujuan?,skck,skck_biaya_masa
+SKCK_MANUAL-07,Saya masih bingung soal mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi; mohon jelaskan dengan bahasa yang mudah dipahami.,skck,skck_manual
+SKCK_MANUAL-08,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi?",skck,skck_manual
+HILANG_DOKUMEN-07,Apa langkah pertama setelah menyadari barang penting hilang?,kehilangan,hilang_dokumen
+HILANG_DOKUMEN-08,Apakah semua kehilangan harus dibuatkan laporan polisi?,kehilangan,hilang_dokumen
+HILANG_KTP-07,Apakah fotokopi KTP atau KK bisa membantu saat melapor kehilangan?,kehilangan,hilang_ktp
+HILANG_KTP-08,"Setelah mendapat surat kehilangan, ke mana mengurus KTP baru?",kehilangan,hilang_ktp
+HILANG_SIM-07,Bolehkah memakai SIM digital sementara kartu fisik hilang?,kehilangan,hilang_sim
+HILANG_SIM-08,Apa langkah yang harus dilakukan setelah SIM hilang?,kehilangan,hilang_sim
+HILANG_STNK_BPKB-07,Apa perbedaan proses pengurusan STNK hilang dan BPKB hilang?,kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-08,Ke kantor mana saya harus melanjutkan pengurusan surat kendaraan yang hilang?,kehilangan,hilang_stnk_bpkb
+HILANG_DICURI-07,Saya masih bingung soal membedakan laporan kehilangan biasa dengan kejadian pencurian; mohon jelaskan dengan bahasa yang mudah dipahami.,kehilangan,hilang_dicuri
+HILANG_DICURI-08,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk membedakan laporan kehilangan biasa dengan kejadian pencurian?",kehilangan,hilang_dicuri
+DUMAS_PENGERTIAN-07,Saya masih bingung soal memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas; mohon jelaskan dengan bahasa yang mudah dipahami.,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-08,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas?",pengaduan,dumas_pengertian
+DUMAS_VS_SPKT-07,"Apa perbedaan laporan kehilangan, laporan polisi, dan Dumas?",pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-08,"Saya bingung harus ke Dumas atau SPKT, bagaimana membedakannya?",pengaduan,dumas_vs_spkt
+DUMAS_ONLINE-07,Apakah Google Form Polsek sama dengan Dumas online resmi?,pengaduan,dumas_online
+DUMAS_ONLINE-08,"Saya ingin menyampaikan keluhan tentang layanan polisi melalui internet, bagaimana caranya?",pengaduan,dumas_online
+DUMAS_BUKTI-07,Saya masih bingung soal menyiapkan bukti pendukung untuk pengaduan masyarakat; mohon jelaskan dengan bahasa yang mudah dipahami.,pengaduan,dumas_bukti
+DUMAS_BUKTI-08,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk menyiapkan bukti pendukung untuk pengaduan masyarakat?",pengaduan,dumas_bukti
+DUMAS_PERSONEL-07,"Saya punya keluhan tentang tindakan petugas, kanal resmi apa yang digunakan?",pengaduan,dumas_personel
+DUMAS_PERSONEL-08,Apakah ada prosedur khusus untuk pengaduan terhadap personel Polri?,pengaduan,dumas_personel
+JAM_SIM-07,Saya masih bingung soal mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung; mohon jelaskan dengan bahasa yang mudah dipahami.,jam_operasional,jam_sim
+JAM_SIM-08,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung?",jam_operasional,jam_sim
+JAM_SKCK-07,Saya masih bingung soal mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung; mohon jelaskan dengan bahasa yang mudah dipahami.,jam_operasional,jam_skck
+JAM_SKCK-08,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung?",jam_operasional,jam_skck
+JAM_PENGADUAN-07,Apakah layanan penerimaan pengaduan tetap tersedia saat dini hari?,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-08,Benarkah pengaduan diterima selama 24 jam?,jam_operasional,jam_pengaduan
+JAM_KANTOR-07,Saya masih bingung soal menemukan alamat kantor Polsek 2x11 Enam Lingkung; mohon jelaskan dengan bahasa yang mudah dipahami.,jam_operasional,jam_kantor
+JAM_KANTOR-08,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk menemukan alamat kantor Polsek 2x11 Enam Lingkung?",jam_operasional,jam_kantor
+JAM_SATPAS-07,Apakah semua kantor polisi memiliki layanan SATPAS?,jam_operasional,jam_satpas
+JAM_SATPAS-08,"Saya mau membuat SIM, bagaimana memastikan lokasi SATPAS yang benar?",jam_operasional,jam_satpas

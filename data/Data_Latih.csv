@@ -1,0 +1,151 @@
+﻿ID,Pertanyaan,Intent,Subtopik
+SYARAT_SIM_BARU-01,Apa persyaratan untuk membuat SIM baru?,sim,syarat_sim_baru
+SYARAT_SIM_BARU-02,Saya belum pernah punya SIM. Dokumen apa yang harus disiapkan?,sim,syarat_sim_baru
+SYARAT_SIM_BARU-03,"Mau bikin SIM pertama kali, harus mulai dari mana?",sim,syarat_sim_baru
+SYARAT_SIM_BARU-04,Syarat bikin SIM A atau C itu apa saja?,sim,syarat_sim_baru
+SYARAT_SIM_BARU-05,"Apakah perlu KTP, surat kesehatan, dan tes psikologi untuk SIM baru?",sim,syarat_sim_baru
+SYARAT_SIM_BARU-06,Bagaimana urutan pendaftaran SIM baru sampai diterbitkan?,sim,syarat_sim_baru
+SIM_BARU_ONLINE-01,Apakah pendaftaran SIM baru bisa dimulai lewat HP?,sim,sim_baru_online
+SIM_BARU_ONLINE-02,Aplikasi apa yang dipakai untuk mendaftar SIM baru secara online?,sim,sim_baru_online
+SIM_BARU_ONLINE-03,Bagaimana daftar SIM baru melalui Digital Korlantas?,sim,sim_baru_online
+SIM_BARU_ONLINE-04,"Kalau daftar SIM online, apakah tetap harus datang ke SATPAS?",sim,sim_baru_online
+SIM_BARU_ONLINE-05,Ujian teori SIM bisa dikerjakan dari rumah atau harus ke kantor?,sim,sim_baru_online
+SIM_BARU_ONLINE-06,"Saya ingin mengurus SIM baru dari aplikasi, bagaimana langkahnya?",sim,sim_baru_online
+SIM_PERPANJANGAN-01,Apa syarat memperpanjang SIM yang masih aktif?,sim,sim_perpanjangan
+SIM_PERPANJANGAN-02,"SIM saya masih berlaku, bagaimana cara memperpanjangnya?",sim,sim_perpanjangan
+SIM_PERPANJANGAN-03,Apakah perpanjangan SIM bisa dilakukan lewat aplikasi SINAR?,sim,sim_perpanjangan
+SIM_PERPANJANGAN-04,Dokumen apa yang harus disiapkan untuk perpanjangan SIM?,sim,sim_perpanjangan
+SIM_PERPANJANGAN-05,Berapa lama sebelum habis masa berlaku saya boleh memperpanjang SIM?,sim,sim_perpanjangan
+SIM_PERPANJANGAN-06,"Untuk perpanjangan SIM, apakah harus tes kesehatan dan psikologi lagi?",sim,sim_perpanjangan
+SIM_MASA_BERLAKU-01,"SIM saya mati kemarin, masih bisa diperpanjang atau harus buat baru?",sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-02,Masa berlaku SIM sudah lewat. Apa langkah yang harus saya ambil?,sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-03,"Kalau SIM kedaluwarsa satu hari, apakah masih bisa diperpanjang?",sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-04,"SIM saya sudah expired, apakah bisa diperpanjang melalui SINAR?",sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-05,Apa yang harus dilakukan kalau terlambat memperpanjang SIM?,sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-06,"Jika masa berlaku SIM habis saat hari libur, bagaimana ketentuannya?",sim,sim_masa_berlaku
+SIM_UJIAN-01,Ujian teori dan praktik SIM terdiri dari apa saja?,sim,sim_ujian
+SIM_UJIAN-02,Apa yang harus dipelajari sebelum tes teori SIM?,sim,sim_ujian
+SIM_UJIAN-03,Bagaimana tahapan ujian praktik untuk mendapatkan SIM?,sim,sim_ujian
+SIM_UJIAN-04,Apakah ujian praktik SIM dilakukan di SATPAS?,sim,sim_ujian
+SIM_UJIAN-05,"Kalau gagal ujian teori SIM, apakah bisa mengulang?",sim,sim_ujian
+SIM_UJIAN-06,Apa saja yang dinilai saat ujian praktik SIM C?,sim,sim_ujian
+SKCK_SYARAT-01,Apa saja syarat membuat SKCK baru untuk melamar pekerjaan?,skck,skck_syarat
+SKCK_SYARAT-02,"Saya mau bikin SKCK pertama kali, dokumen apa yang harus disiapkan?",skck,skck_syarat
+SKCK_SYARAT-03,Berkas apa yang dibutuhkan untuk mengurus SKCK sebagai WNI?,skck,skck_syarat
+SKCK_SYARAT-04,"Apakah membuat SKCK perlu KTP, KK, akta lahir, dan ijazah?",skck,skck_syarat
+SKCK_SYARAT-05,Apa persyaratan SKCK terbaru untuk keperluan kerja?,skck,skck_syarat
+SKCK_SYARAT-06,Saya belum pernah membuat SKCK. Bagaimana prosedur dan syaratnya?,skck,skck_syarat
+SKCK_ONLINE_SUPERAPP-01,Bagaimana cara membuat SKCK online melalui Polri Super App?,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-02,Aplikasi apa yang digunakan untuk mengurus SKCK dari HP?,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-03,"Saya mau daftar SKCK online, harus membuka aplikasi yang mana?",skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-04,Apakah pendaftaran SKCK sekarang dilakukan lewat Super App Polri?,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-05,Apa urutan mengajukan SKCK dari registrasi sampai pembayaran di aplikasi?,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-06,"Setelah mengisi data SKCK di Super App, apa tahap berikutnya?",skck,skck_online_superapp
+SKCK_JKN-01,Apakah BPJS Kesehatan harus aktif saat membuat SKCK?,skck,skck_jkn
+SKCK_JKN-02,"BPJS saya tidak aktif, apakah pengajuan SKCK bisa diproses?",skck,skck_jkn
+SKCK_JKN-03,Apakah semua pemohon SKCK wajib punya JKN aktif?,skck,skck_jkn
+SKCK_JKN-04,Bagaimana jika saya belum terdaftar BPJS ketika mengajukan SKCK?,skck,skck_jkn
+SKCK_JKN-05,Apakah ada pengecualian syarat BPJS untuk SKCK?,skck,skck_jkn
+SKCK_JKN-06,Bukti kepesertaan JKN apa yang perlu disiapkan untuk SKCK?,skck,skck_jkn
+SKCK_BIAYA_MASA-01,Berapa biaya resmi pembuatan SKCK sekarang?,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-02,Berapa PNBP untuk menerbitkan SKCK?,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-03,SKCK berlaku berapa lama setelah diterbitkan?,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-04,"Kalau SKCK sudah enam bulan, apakah perlu mengajukan baru?",skck,skck_biaya_masa
+SKCK_BIAYA_MASA-05,Di mana saya melihat biaya SKCK yang resmi?,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-06,Apakah biaya SKCK dibayar melalui aplikasi atau di loket?,skck,skck_biaya_masa
+SKCK_MANUAL-01,Bagaimana cara mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi?,skck,skck_manual
+SKCK_MANUAL-02,Apa saja syarat atau ketentuan untuk mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi?,skck,skck_manual
+SKCK_MANUAL-03,Saya mau mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi. Apa yang perlu saya siapkan?,skck,skck_manual
+SKCK_MANUAL-04,"Kalau ingin mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi, langkah pertama yang harus dilakukan apa?",skck,skck_manual
+SKCK_MANUAL-05,Bisa jelaskan alur mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi dari awal sampai selesai?,skck,skck_manual
+SKCK_MANUAL-06,Dokumen atau informasi apa yang dibutuhkan ketika mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi?,skck,skck_manual
+HILANG_DOKUMEN-01,"Saya kehilangan dokumen, bagaimana cara melapor ke polisi?",kehilangan,hilang_dokumen
+HILANG_DOKUMEN-02,"Kalau barang atau surat penting hilang, harus ke bagian mana?",kehilangan,hilang_dokumen
+HILANG_DOKUMEN-03,Apa yang perlu disiapkan saat membuat surat keterangan kehilangan?,kehilangan,hilang_dokumen
+HILANG_DOKUMEN-04,Bagaimana proses melaporkan kehilangan di SPKT?,kehilangan,hilang_dokumen
+HILANG_DOKUMEN-05,Apakah laporan kehilangan bisa dimulai dengan datang ke Polsek?,kehilangan,hilang_dokumen
+HILANG_DOKUMEN-06,Dokumen apa yang perlu dibawa untuk melapor kehilangan?,kehilangan,hilang_dokumen
+HILANG_KTP-01,"KTP elektronik saya hilang, apa yang harus dilakukan lebih dulu?",kehilangan,hilang_ktp
+HILANG_KTP-02,Apakah perlu surat kehilangan polisi untuk mengurus KTP pengganti?,kehilangan,hilang_ktp
+HILANG_KTP-03,"Kalau KTP hilang, apakah saya harus ke SPKT atau Dukcapil dulu?",kehilangan,hilang_ktp
+HILANG_KTP-04,Dokumen apa yang dibawa saat melaporkan KTP hilang?,kehilangan,hilang_ktp
+HILANG_KTP-05,Bagaimana mengurus e-KTP yang hilang di luar kota?,kehilangan,hilang_ktp
+HILANG_KTP-06,"Dompet saya hilang dan KTP ada di dalamnya, langkah awalnya apa?",kehilangan,hilang_ktp
+HILANG_SIM-01,"SIM saya hilang, bagaimana mengurus penggantinya?",kehilangan,hilang_sim
+HILANG_SIM-02,Apa syarat mengurus SIM yang hilang?,kehilangan,hilang_sim
+HILANG_SIM-03,Apakah saya perlu surat kehilangan sebelum mengurus SIM pengganti?,kehilangan,hilang_sim
+HILANG_SIM-04,"Kalau SIM hilang di luar daerah, harus melapor ke mana?",kehilangan,hilang_sim
+HILANG_SIM-05,Bagaimana proses penggantian SIM hilang di SATPAS?,kehilangan,hilang_sim
+HILANG_SIM-06,Dokumen apa yang perlu dibawa untuk mengurus SIM hilang?,kehilangan,hilang_sim
+HILANG_STNK_BPKB-01,"STNK motor saya hilang, apa prosedur pengurusannya?",kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-02,"Kalau BPKB hilang, harus melapor ke mana?",kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-03,Apakah surat kehilangan diperlukan untuk mengurus STNK pengganti?,kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-04,Dokumen apa yang disiapkan jika STNK atau BPKB hilang?,kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-05,Bagaimana mengurus STNK hilang atas nama orang lain?,kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-06,"Jika surat kendaraan hilang, apakah harus membuat laporan ke SPKT?",kehilangan,hilang_stnk_bpkb
+HILANG_DICURI-01,Bagaimana cara membedakan laporan kehilangan biasa dengan kejadian pencurian?,kehilangan,hilang_dicuri
+HILANG_DICURI-02,Apa saja syarat atau ketentuan untuk membedakan laporan kehilangan biasa dengan kejadian pencurian?,kehilangan,hilang_dicuri
+HILANG_DICURI-03,Saya mau membedakan laporan kehilangan biasa dengan kejadian pencurian. Apa yang perlu saya siapkan?,kehilangan,hilang_dicuri
+HILANG_DICURI-04,"Kalau ingin membedakan laporan kehilangan biasa dengan kejadian pencurian, langkah pertama yang harus dilakukan apa?",kehilangan,hilang_dicuri
+HILANG_DICURI-05,Bisa jelaskan alur membedakan laporan kehilangan biasa dengan kejadian pencurian dari awal sampai selesai?,kehilangan,hilang_dicuri
+HILANG_DICURI-06,Dokumen atau informasi apa yang dibutuhkan ketika membedakan laporan kehilangan biasa dengan kejadian pencurian?,kehilangan,hilang_dicuri
+DUMAS_PENGERTIAN-01,Bagaimana cara memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas?,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-02,Apa saja syarat atau ketentuan untuk memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas?,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-03,Saya mau memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas. Apa yang perlu saya siapkan?,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-04,"Kalau ingin memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas, langkah pertama yang harus dilakukan apa?",pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-05,Bisa jelaskan alur memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas dari awal sampai selesai?,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-06,Dokumen atau informasi apa yang dibutuhkan ketika memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas?,pengaduan,dumas_pengertian
+DUMAS_VS_SPKT-01,Apa beda pengaduan Dumas dengan laporan pidana di SPKT?,pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-02,"Kalau saya ditipu saat transaksi online, apakah masuk Dumas atau SPKT?",pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-03,Masalah seperti apa yang harus dilaporkan melalui SPKT?,pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-04,Keluhan tentang perilaku polisi masuk Dumas atau laporan polisi?,pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-05,Bagaimana menentukan apakah masalah saya termasuk pengaduan masyarakat atau tindak pidana?,pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-06,"Jika barang dicuri, apakah saya harus mengisi Dumas?",pengaduan,dumas_vs_spkt
+DUMAS_ONLINE-01,Di mana situs resmi untuk mengirim Dumas Polri?,pengaduan,dumas_online
+DUMAS_ONLINE-02,Bagaimana menyampaikan pengaduan pelayanan polisi lewat internet?,pengaduan,dumas_online
+DUMAS_ONLINE-03,Apakah ada website resmi untuk mengadukan pelayanan kepolisian?,pengaduan,dumas_online
+DUMAS_ONLINE-04,"Kalau mau mengadu secara online tentang anggota atau layanan Polri, ke mana?",pengaduan,dumas_online
+DUMAS_ONLINE-05,Apa alamat kanal Dumas resmi Polri?,pengaduan,dumas_online
+DUMAS_ONLINE-06,Bagaimana cara mengisi pengaduan melalui dumas.polri.go.id?,pengaduan,dumas_online
+DUMAS_BUKTI-01,Bagaimana cara menyiapkan bukti pendukung untuk pengaduan masyarakat?,pengaduan,dumas_bukti
+DUMAS_BUKTI-02,Apa saja syarat atau ketentuan untuk menyiapkan bukti pendukung untuk pengaduan masyarakat?,pengaduan,dumas_bukti
+DUMAS_BUKTI-03,Saya mau menyiapkan bukti pendukung untuk pengaduan masyarakat. Apa yang perlu saya siapkan?,pengaduan,dumas_bukti
+DUMAS_BUKTI-04,"Kalau ingin menyiapkan bukti pendukung untuk pengaduan masyarakat, langkah pertama yang harus dilakukan apa?",pengaduan,dumas_bukti
+DUMAS_BUKTI-05,Bisa jelaskan alur menyiapkan bukti pendukung untuk pengaduan masyarakat dari awal sampai selesai?,pengaduan,dumas_bukti
+DUMAS_BUKTI-06,Dokumen atau informasi apa yang dibutuhkan ketika menyiapkan bukti pendukung untuk pengaduan masyarakat?,pengaduan,dumas_bukti
+DUMAS_PERSONEL-01,Bagaimana melaporkan dugaan pelanggaran oleh anggota polisi?,pengaduan,dumas_personel
+DUMAS_PERSONEL-02,"Saya ingin mengadukan perilaku petugas yang tidak pantas, ke mana?",pengaduan,dumas_personel
+DUMAS_PERSONEL-03,"Kalau merasa diperlakukan tidak adil oleh anggota Polri, bagaimana mengadu?",pengaduan,dumas_personel
+DUMAS_PERSONEL-04,Apakah dugaan penyalahgunaan wewenang polisi bisa dilaporkan melalui Dumas?,pengaduan,dumas_personel
+DUMAS_PERSONEL-05,Apa yang perlu dicatat jika ingin mengadukan perilaku personel kepolisian?,pengaduan,dumas_personel
+DUMAS_PERSONEL-06,Bagaimana mengadukan pelayanan anggota polisi yang tidak sesuai prosedur?,pengaduan,dumas_personel
+JAM_SIM-01,Bagaimana cara mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_sim
+JAM_SIM-02,Apa saja syarat atau ketentuan untuk mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_sim
+JAM_SIM-03,Saya mau mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung. Apa yang perlu saya siapkan?,jam_operasional,jam_sim
+JAM_SIM-04,"Kalau ingin mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung, langkah pertama yang harus dilakukan apa?",jam_operasional,jam_sim
+JAM_SIM-05,Bisa jelaskan alur mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung dari awal sampai selesai?,jam_operasional,jam_sim
+JAM_SIM-06,Dokumen atau informasi apa yang dibutuhkan ketika mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_sim
+JAM_SKCK-01,Bagaimana cara mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_skck
+JAM_SKCK-02,Apa saja syarat atau ketentuan untuk mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_skck
+JAM_SKCK-03,Saya mau mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung. Apa yang perlu saya siapkan?,jam_operasional,jam_skck
+JAM_SKCK-04,"Kalau ingin mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung, langkah pertama yang harus dilakukan apa?",jam_operasional,jam_skck
+JAM_SKCK-05,Bisa jelaskan alur mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung dari awal sampai selesai?,jam_operasional,jam_skck
+JAM_SKCK-06,Dokumen atau informasi apa yang dibutuhkan ketika mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_skck
+JAM_PENGADUAN-01,Apakah pengaduan masyarakat bisa diterima selama 24 jam?,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-02,"Kalau datang tengah malam untuk mengadu, apakah ada petugas?",jam_operasional,jam_pengaduan
+JAM_PENGADUAN-03,Apakah saya bisa menyampaikan pengaduan pada malam hari?,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-04,Jam penerimaan pengaduan di Polsek sampai pukul berapa?,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-05,Apakah pengaduan bisa disampaikan di luar jam kantor?,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-06,"Kalau ada keluhan pelayanan polisi pada hari libur, harus bagaimana?",jam_operasional,jam_pengaduan
+JAM_KANTOR-01,Bagaimana cara menemukan alamat kantor Polsek 2x11 Enam Lingkung?,jam_operasional,jam_kantor
+JAM_KANTOR-02,Apa saja syarat atau ketentuan untuk menemukan alamat kantor Polsek 2x11 Enam Lingkung?,jam_operasional,jam_kantor
+JAM_KANTOR-03,Saya mau menemukan alamat kantor Polsek 2x11 Enam Lingkung. Apa yang perlu saya siapkan?,jam_operasional,jam_kantor
+JAM_KANTOR-04,"Kalau ingin menemukan alamat kantor Polsek 2x11 Enam Lingkung, langkah pertama yang harus dilakukan apa?",jam_operasional,jam_kantor
+JAM_KANTOR-05,Bisa jelaskan alur menemukan alamat kantor Polsek 2x11 Enam Lingkung dari awal sampai selesai?,jam_operasional,jam_kantor
+JAM_KANTOR-06,Dokumen atau informasi apa yang dibutuhkan ketika menemukan alamat kantor Polsek 2x11 Enam Lingkung?,jam_operasional,jam_kantor
+JAM_SATPAS-01,Pembuatan SIM dilakukan di Polsek atau harus ke SATPAS?,jam_operasional,jam_satpas
+JAM_SATPAS-02,Apakah Polsek 2x11 Enam Lingkung bisa menerbitkan SIM?,jam_operasional,jam_satpas
+JAM_SATPAS-03,"Kalau mau tes praktik SIM, saya harus datang ke mana?",jam_operasional,jam_satpas
+JAM_SATPAS-04,Apakah pengurusan SIM baru dilakukan langsung di SATPAS?,jam_operasional,jam_satpas
+JAM_SATPAS-05,Di mana lokasi unit yang berwenang menerbitkan SIM?,jam_operasional,jam_satpas
+JAM_SATPAS-06,Polsek hanya memberi informasi SIM atau bisa membuat SIM juga?,jam_operasional,jam_satpas
